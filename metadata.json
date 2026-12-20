@@ -128,7 +128,7 @@
       "description": "Flight Analyser tasks YAML.",
       "contentUrl": "tasks/flight_analyser.yaml",
       "encodingFormat": "application/x-yaml",
-      "sha256": "678567afbdee3afe751dc7c49301e54d9c93f8dd619b9708529e0066eb08b7c8"
+      "sha256": "dd3012a063e0dbee38d9c2f8a686ac18cffec927cac3f676664b55755be78ef3"
     }
 
   ],

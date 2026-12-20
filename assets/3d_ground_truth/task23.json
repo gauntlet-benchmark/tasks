@@ -1,8 +1,8 @@
 {
-  "id": "997d560e-fb4a-474a-966e-60645619812b",
+  "id": "b2d715e7-4600-47e1-a5b0-16eff8b2dad5",
   "name": "Single Cube Scene",
-  "createdAt": 1775565851247,
-  "updatedAt": 1775567373003,
+  "createdAt": 1789330757486,
+  "updatedAt": 1789330757486,
   "version": 1,
   "metadata": {
     "description": "",
@@ -11,14 +11,14 @@
   "scene": {
     "objects": [
       {
-        "id": "d8559bd2-e5a7-46d2-8c48-31b7cb15f23c",
+        "id": "d82dcc73-5983-460b-9d18-7f5355554cc2",
         "type": "cube",
         "name": "Cube 1",
         "visible": true,
         "locked": false,
         "position": [
           0,
-          1.5,
+          1,
           0
         ],
         "rotation": [
@@ -36,14 +36,14 @@
         "wireframe": false
       },
       {
-        "id": "cube-97401a3a-9b59-41e1-83df-fe4f8f8e9195",
+        "id": "cube-74b7f963-99ab-4a27-94cd-bcdfb86bb1a0",
         "type": "cube",
         "name": "Cube 2",
         "visible": true,
         "locked": false,
         "position": [
           0,
-          0.5,
+          0.25,
           0
         ],
         "rotation": [
@@ -53,7 +53,7 @@
         ],
         "scale": [
           1,
-          1,
+          0.5,
           1
         ],
         "color": "#0000ff",
@@ -61,14 +61,14 @@
         "wireframe": false
       },
       {
-        "id": "cube-e0257113-9b0b-445e-b5e4-8d37097a98de",
+        "id": "cube-115ed270-862e-422a-b025-166a0605cef6",
         "type": "cube",
         "name": "Cube 3",
         "visible": true,
         "locked": false,
         "position": [
           0,
-          2.5,
+          2.25,
           0
         ],
         "rotation": [
@@ -78,7 +78,7 @@
         ],
         "scale": [
           1,
-          1,
+          1.5,
           1
         ],
         "color": "#00ff00",

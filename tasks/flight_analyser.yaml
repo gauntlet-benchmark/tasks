@@ -145,7 +145,7 @@ tasks:
     }
     ```
   gt:
-    answer: '{"count": 3}'
+    answer: '{"count": 8}'
 - id: tc_frad_007
   difficulty_level: easy
   prompt: |-
@@ -289,7 +289,7 @@ tasks:
     }
     ```
   gt:
-    answer: '{"callsign": "AAL1535"}'
+    answer: '{"callsign": "JBU752"}'
 - id: tc_frad_013
   difficulty_level: medium
   prompt: |-
@@ -506,7 +506,7 @@ tasks:
     }
     ```
   gt:
-    answer: '{"num_country_borders": 4, "countries": ["Belgium", "Germany", "Austria", "Slovenia"]}'
+    answer: '{"num_country_borders": 3, "countries": ["Belgium", "Germany", "Austria", "Slovenia"]}'
   eval_config:
     tolerance_fields:
       num_country_borders: 1
