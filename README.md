@@ -1,6 +1,6 @@
 # GauntletBenchmark
 
-A multi-domain agent benchmark covering five interactive web applications: **Workflow Builder** (n8n-style pipelines), **3D Modeller** (Three.js scenes), **Video Editor** (browser-based timeline), **Circuit Designer** (CircuitJS), and **Flight Analyser** (ADS-B replay).
+A multi-domain agent benchmark covering five interactive web applications: **Workflow Builder**, **3D Modeller**, **Video Editor**, **Circuit Designer**, and **Flight Analyser**.
 
 Each application contributes 27 tasks at a mix of *easy*, *medium*, and *hard* difficulties, for a total of **135 tasks**. Tasks ask the agent to perform a goal-oriented sequence of UI actions and report a structured JSON answer; the answer (and, where applicable, the resulting application state) is then compared against an authoritative ground truth.
 
